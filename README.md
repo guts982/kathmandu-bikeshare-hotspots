@@ -2,7 +2,7 @@
 
 Code, data and results for the MSc thesis of Amit Kumar Karn (240754), MSc Data Science and Computational Intelligence, Softwarica College of IT & E-Commerce, in collaboration with Coventry University. Module STW7048CEM. Supervisor: Manoj Shrestha.
 
-Kathmandu has no bike-sharing system and no trip records. This project uses open data to find where demand for a first network is likely to concentrate, and tests how far the answer depends on the analyst's own choices.
+Kathmandu has no public bike-sharing system and no published trip records. This project uses open data to find where demand for station-based bike sharing is likely to concentrate, and tests how far the answer depends on the analyst's own choices.
 
 ## Main results
 
@@ -13,7 +13,7 @@ Kathmandu has no bike-sharing system and no trip records. This project uses open
 
 ![Robust hotspots](outputs/figures/fig07_robust_hotspots.png)
 
-The index measures potential demand, not observed trips. It has not been validated against ridership, because none exists yet.
+The index measures potential demand, not observed trips. It has not been validated against ridership, because no public trip data exist.
 
 ## Method
 
