@@ -54,6 +54,7 @@ Stage 1 is not needed for this, because its output is already in `data/kathmandu
 - `outputs/figures/`: the maps and charts
 - `outputs/log_*.txt`: the console output of stages 4 to 7
 - `thesis/`: the submitted thesis (PDF)
+- `presentation/`: the defence slides
 
 ## Data sources and licences
 
