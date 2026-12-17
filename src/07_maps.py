@@ -18,7 +18,7 @@ from shapely.geometry import Point
 sys.path.insert(0, str(Path(__file__).parent))
 from config import CRS, FIG, GPKG, TAB
 
-# ---- palette (reference palette, light mode; see dataviz skill references/palette.md)
+# ---- palette
 INK, INK2, GRID, AXIS, SURF = "#191919", "#666666", "#e7e7e7", "#c2c2c2", "#ffffff"
 CAT = ["#257de0", "#f47230", "#00b894"]           # categorical slots 1-3, fixed order
 NEUTRAL = "#d9d9d9"
