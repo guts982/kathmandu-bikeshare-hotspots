@@ -1,0 +1,43 @@
+{
+  "eps_selected": 100.0,
+  "hdbscan_min_cluster_size_selected": 100,
+  "min_samples": 10,
+  "dbscan": {
+    "n_clusters": 101,
+    "noise_share": 0.11706501603939819,
+    "median_size": 19.0
+  },
+  "hdbscan": {
+    "n_clusters": 41,
+    "noise_share": 0.3273392671576379,
+    "median_size": 225.0
+  },
+  "agreement": {
+    "dbscan": {
+      "cell_jaccard": 0.2095006090133983,
+      "n_zones": 10,
+      "zones_with_cluster": 10,
+      "zones_without_cluster_residential": 0,
+      "n_clusters": 101,
+      "clusters_in_zone": 31,
+      "clusters_outside_zone_destination": 70
+    },
+    "hdbscan": {
+      "cell_jaccard": 0.23424878836833601,
+      "n_zones": 10,
+      "zones_with_cluster": 10,
+      "zones_without_cluster_residential": 0,
+      "n_clusters": 41,
+      "clusters_in_zone": 28,
+      "clusters_outside_zone_destination": 13
+    }
+  },
+  "lisa_counts": {
+    "NS": 929,
+    "HH": 239,
+    "LL": 233,
+    "LH": 26,
+    "HL": 8
+  },
+  "gi_hot_cells": 172
+}

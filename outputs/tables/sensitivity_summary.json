@@ -1,0 +1,9 @@
+{
+  "n_scenarios": 12,
+  "cells_hot_any": 361,
+  "cells_hot_all": 54,
+  "robust_cells": 93,
+  "robust_area_km2": 5.8125,
+  "robust_population": 369770.06123500003,
+  "n_robust_zones": 8
+}

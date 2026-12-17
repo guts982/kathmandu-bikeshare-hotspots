@@ -1,0 +1,9 @@
+robust_zone,name,places_inside,n_cells,area_km2,population,mean_pbsdi,mean_hot_share,dominant_type,P,E,C,T,B
+1,Koteshwar,Koteshwar; Subidhanagar; Basuki Nagar; Mahadevasthan; Minbhawan; Sahayogi Nagar; Seti O.P.; Aalok Nagar,13,0.812,45998.002,0.743,0.91,T1: Dense mixed-use core,0.955,0.648,0.815,0.441,0.854
+2,Baneshwar,Baneshwar; Naya Baneshwar; Suruchi Tol; Buddhnagar; Srijana Tole; Thapa Gaun; Gurans Tol; Bogati Tol; Lakhe Chaur; Pushpa Nagar; Bijay Chowk; Pipple Bot; Bhimsen Gola,21,1.312,85132.159,0.777,0.98,T1: Dense mixed-use core,0.967,0.763,0.638,0.648,0.871
+3,Gyaneshwar / Ghattekulo,Gyaneshwar; Ghattekulo; Baghbazar; Basantapur Durbar; Sano Gaucharan; Kamalakshi; Bhotahity; Nhaikantalla; Kamalpokhari; Tengal; Makkhan; Dillibazar; Maitidevi; Thamel; Narayan Chaur; Kalikasthan; Nayabazar; Sabal Bahal; Tadha Bahal; RNAC; Indra Chowk; Tahiti; New Road Gate; Asan Tol; Kalopul; Bhagwan Bahal; Naghal; Thyaemaru; Naradevi; Naxal; Balkumari; Lut Chok; Kel Tol; Sorakhutte; Bansh Ghari; Chhetrapati; Bhedasing; Paknajol; Yetkha Bahal,50,3.125,206837.339,0.767,0.948,T1: Dense mixed-use core,0.967,0.655,0.75,0.579,0.884
+4,Paneku Tol,Paneku Tol,1,0.062,2048.909,0.521,0.833,T0: Lower-intensity residential,0.908,0.0,0.687,0.336,0.676
+5,Chabahil,Chabahil; Gangahiti; Gopi Krishna Nagar; Maiju Bahal; Chuchepati; Binayak Tol; Saraswati Nagar; Shanti Goreto; Gopi Krishna,5,0.312,18747.515,0.815,0.983,T2: Transit-served commercial corridor,0.961,0.807,0.623,0.794,0.889
+6,Pani Tanki,Pani Tanki,1,0.062,1536.682,0.43,0.917,T0: Lower-intensity residential,0.883,0.0,0.359,0.418,0.491
+7,Machhapokhari,Machhapokhari,1,0.062,4507.599,0.646,0.833,T2: Transit-served commercial corridor,0.977,0.0,0.58,0.957,0.716
+8,Deepjyoti (nearest),,1,0.062,4961.857,0.726,0.917,T1: Dense mixed-use core,0.986,0.599,0.783,0.457,0.804

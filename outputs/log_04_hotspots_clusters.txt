@@ -1,0 +1,46 @@
+Gi* hot cells (FDR 0.05): 172 / 1435; LISA HH: 239, HL: 8, LH: 26
+22133 activity points
+    eps  n_clusters  noise_share  median_size  ari_vs_prev  neighbour_ari
+0    40         234        0.375         19.5          NaN            NaN
+1    60         176        0.251         21.0        0.537          0.622
+2    80         142        0.167         20.0        0.707          0.676
+3   100         101        0.117         19.0        0.645          0.693
+4   120          71        0.085         21.0        0.742            NaN
+5   140          64        0.060         21.5        0.625            NaN
+6   160          42        0.044         23.5        0.456            NaN
+7   180          34        0.030         25.0        0.589            NaN
+8   200          23        0.020         25.0        0.880            NaN
+9   220          19        0.015         23.0        0.890            NaN
+10  240          15        0.011         25.0        0.956            NaN
+11  260           9        0.008         23.0        0.495            NaN
+12  280           8        0.007         24.0        0.947            NaN
+13  300           5        0.005         26.0        0.878            NaN 
+-> eps* = 100.0
+   min_cluster_size  n_clusters  noise_share  median_size  ari_vs_prev  neighbour_ari
+0                15         320        0.352         33.0          NaN            NaN
+1                25         193        0.328         47.0        0.647          0.708
+2                40         121        0.355         74.0        0.768          0.763
+3                60          73        0.346        140.0        0.758          0.736
+4               100          41        0.327        225.0        0.715          0.797
+5               150          32        0.316        349.0        0.879            NaN 
+-> min_cluster_size* = 100.0
+{
+ "dbscan": {
+  "cell_jaccard": 0.2095006090133983,
+  "n_zones": 10,
+  "zones_with_cluster": 10,
+  "zones_without_cluster_residential": 0,
+  "n_clusters": 101,
+  "clusters_in_zone": 31,
+  "clusters_outside_zone_destination": 70
+ },
+ "hdbscan": {
+  "cell_jaccard": 0.23424878836833601,
+  "n_zones": 10,
+  "zones_with_cluster": 10,
+  "zones_without_cluster_residential": 0,
+  "n_clusters": 41,
+  "clusters_in_zone": 28,
+  "clusters_outside_zone_destination": 13
+ }
+}

@@ -1,0 +1,7 @@
+# 415 MB, over GitHub's 100 MB file limit: download from Geofabrik (see README)
+data/raw/*.osm.pbf
+
+__pycache__/
+*.pyc
+.venv/
+.DS_Store

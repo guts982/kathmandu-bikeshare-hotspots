@@ -1,0 +1,15 @@
+{
+  "k": 4,
+  "bootstrap_ari_mean": 0.975630024477316,
+  "bootstrap_ari_sd": 0.015717563268938726,
+  "spatial_coherence": {
+    "observed_same_type_share": 0.5261538461538462,
+    "expected_random": 0.34751569158299844
+  },
+  "type_names": {
+    "3": "T3: Open or non-built land",
+    "2": "T2: Transit-served commercial corridor",
+    "1": "T1: Dense mixed-use core",
+    "0": "T0: Lower-intensity residential"
+  }
+}

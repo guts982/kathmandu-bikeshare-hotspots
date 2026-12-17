@@ -1,0 +1,68 @@
+{
+  "boundary": {
+    "source": "OSM Ring Road geometry (Geofabrik extract); study area = ring interior + 1.5 km buffer",
+    "retrieved": "2026-12-15T19:31:00",
+    "n_features": 2
+  },
+  "poi_education": {
+    "source": "OpenStreetMap (Geofabrik extract)",
+    "retrieved": "2026-12-15T19:31:33",
+    "n_features": 1763
+  },
+  "poi_commercial": {
+    "source": "OpenStreetMap (Geofabrik extract)",
+    "retrieved": "2026-12-15T19:31:33",
+    "n_features": 20043
+  },
+  "poi_health": {
+    "source": "OpenStreetMap (Geofabrik extract)",
+    "retrieved": "2026-12-15T19:31:33",
+    "n_features": 544
+  },
+  "poi_recreation": {
+    "source": "OpenStreetMap (Geofabrik extract)",
+    "retrieved": "2026-12-15T19:31:33",
+    "n_features": 566
+  },
+  "places": {
+    "source": "OSM place nodes (Geofabrik)",
+    "retrieved": "2026-12-15T19:37:56",
+    "n_features": 324
+  },
+  "transit": {
+    "source": "OSM bus stops/platforms/stations (Geofabrik), merged within 25 m",
+    "retrieved": "2026-12-15T19:31:34",
+    "n_features": 327
+  },
+  "buildings": {
+    "source": "OSM building footprints (representative point + footprint area; Geofabrik)",
+    "retrieved": "2026-12-15T19:31:34",
+    "n_features": 220594
+  },
+  "street_edges": {
+    "source": "OSM walkable highways (Geofabrik); clipped to study area",
+    "retrieved": "2026-12-15T19:31:44",
+    "n_features": 17252
+  },
+  "street_nodes": {
+    "source": "Intersections (>=3 street ends) consolidated within 15 m",
+    "retrieved": "2026-12-15T19:31:46",
+    "n_features": 15232
+  },
+  "population": {
+    "source": "https://dataforgood-fb-data.s3.amazonaws.com/hrsl-cogs/hrsl_general/hrsl_general-latest.vrt",
+    "retrieved": "2026-12-15T19:35:59",
+    "shape": [
+      432,
+      410
+    ]
+  },
+  "copernicus_dem": {
+    "source": "https://copernicus-dem-30m.s3.amazonaws.com/Copernicus_DSM_COG_10_N27_00_E085_00_DEM/Copernicus_DSM_COG_10_N27_00_E085_00_DEM.tif",
+    "retrieved": "2026-12-15T19:36:11",
+    "shape": [
+      432,
+      410
+    ]
+  }
+}

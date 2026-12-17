@@ -1,0 +1,1 @@
+figures written: ['fig01_study_area.png', 'fig02_feature_distributions.png', 'fig03_pbsdi_equal.png', 'fig04_gistar_lisa.png', 'fig05_density_clusters.png', 'fig06_typology.png', 'fig07_robust_hotspots.png', 'fig08_diagnostics.png']

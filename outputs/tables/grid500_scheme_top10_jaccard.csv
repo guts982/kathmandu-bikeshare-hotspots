@@ -1,0 +1,4 @@
+,pbsdi_equal,pbsdi_pop,pbsdi_activity
+pbsdi_equal,1.0,0.8,0.714
+pbsdi_pop,0.8,1.0,0.6
+pbsdi_activity,0.714,0.6,1.0

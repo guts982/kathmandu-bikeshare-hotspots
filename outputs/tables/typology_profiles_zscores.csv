@@ -1,0 +1,5 @@
+,pop_dens,edu_dens,com_dens,health_dens,rec_dens,transit_dens,bldg_dens,bldg_cover,inter_dens,road_dens_km,dist_transit_m,slope_deg,label
+0,-0.21,-0.71,-0.79,-0.41,-0.35,-0.42,-0.26,-0.71,-0.13,-0.24,0.5,0.29,T0: Lower-intensity residential
+1,0.34,0.49,0.5,0.15,0.24,-0.45,0.44,0.61,0.33,0.28,0.17,-0.26,T1: Dense mixed-use core
+2,0.29,0.39,0.59,0.54,0.2,2.17,0.24,0.33,0.27,0.47,-1.64,-0.2,T2: Transit-served commercial corridor
+3,-2.96,-1.01,-1.31,-0.46,-0.47,-0.36,-3.47,-2.0,-3.42,-2.84,0.63,1.25,T3: Open or non-built land

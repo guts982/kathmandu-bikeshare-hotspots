@@ -1,0 +1,5 @@
+type,label,n_cells,share_cells,pop_dens,edu_dens,com_dens,health_dens,rec_dens,transit_dens,bldg_dens,bldg_cover,inter_dens,road_dens_km,dist_transit_m,slope_deg,pop
+0,T0: Lower-intensity residential,488,0.34,25754.22,5.11,30.55,1.17,1.91,0.2,1557.31,0.17,138.48,19.89,426.21,6.29,1579.39
+1,T1: Dense mixed-use core,645,0.45,48715.11,29.18,333.57,7.42,9.56,0.0,3312.77,0.32,203.21,24.44,333.37,4.17,3025.55
+2,T2: Transit-served commercial corridor,240,0.17,46037.84,28.76,380.61,13.94,8.2,20.9,2673.85,0.29,191.03,26.9,91.58,4.43,2875.47
+3,T3: Open or non-built land,62,0.04,4142.78,1.29,2.59,0.77,0.77,0.77,124.98,0.02,15.25,7.1,462.26,9.97,258.9

@@ -1,0 +1,34 @@
+12 scenarios; hot cells per scenario:
+250m|equal|fdr05       172
+250m|equal|raw01       141
+250m|pop|fdr05         197
+250m|pop|raw01         175
+250m|activity|fdr05    174
+250m|activity|raw01    130
+500m|equal|fdr05       244
+500m|equal|raw01       220
+500m|pop|fdr05         280
+500m|pop|raw01         260
+500m|activity|fdr05    208
+500m|activity|raw01    196
+cells hot in >=1 scenario: 361, robust (>=80%): 93
+  dropped  hot_cells  robust_cells_still_hot  share_of_robust_retained
+0       P        160                      87                     0.935
+1       E        185                      84                     0.903
+2       C        137                      76                     0.817
+3       T        184                      80                     0.860
+4       B        128                      76                     0.817
+   robust_zone                     name                                                                                                                                                                                                                                                                                                                                                                                                                                                    places_inside  n_cells  area_km2  population  mean_pbsdi  mean_hot_share                           dominant_type     P     E     C     T     B
+0            1                Koteshwar                                                                                                                                                                                                                                                                                                                                                          Koteshwar; Subidhanagar; Basuki Nagar; Mahadevasthan; Minbhawan; Sahayogi Nagar; Seti O.P.; Aalok Nagar       13      0.81    45998.00        0.74            0.91                T1: Dense mixed-use core  0.96  0.65  0.82  0.44  0.85
+1            2                Baneshwar                                                                                                                                                                                                                                                                                           Baneshwar; Naya Baneshwar; Suruchi Tol; Buddhnagar; Srijana Tole; Thapa Gaun; Gurans Tol; Bogati Tol; Lakhe Chaur; Pushpa Nagar; Bijay Chowk; Pipple Bot; Bhimsen Gola       21      1.31    85132.16        0.78            0.98                T1: Dense mixed-use core  0.97  0.76  0.64  0.65  0.87
+2            3  Gyaneshwar / Ghattekulo  Gyaneshwar; Ghattekulo; Baghbazar; Basantapur Durbar; Sano Gaucharan; Kamalakshi; Bhotahity; Nhaikantalla; Kamalpokhari; Tengal; Makkhan; Dillibazar; Maitidevi; Thamel; Narayan Chaur; Kalikasthan; Nayabazar; Sabal Bahal; Tadha Bahal; RNAC; Indra Chowk; Tahiti; New Road Gate; Asan Tol; Kalopul; Bhagwan Bahal; Naghal; Thyaemaru; Naradevi; Naxal; Balkumari; Lut Chok; Kel Tol; Sorakhutte; Bansh Ghari; Chhetrapati; Bhedasing; Paknajol; Yetkha Bahal       50      3.12   206837.34        0.77            0.95                T1: Dense mixed-use core  0.97  0.66  0.75  0.58  0.88
+3            4               Paneku Tol                                                                                                                                                                                                                                                                                                                                                                                                                                                       Paneku Tol        1      0.06     2048.91        0.52            0.83         T0: Lower-intensity residential  0.91  0.00  0.69  0.34  0.68
+4            5                 Chabahil                                                                                                                                                                                                                                                                                                                                      Chabahil; Gangahiti; Gopi Krishna Nagar; Maiju Bahal; Chuchepati; Binayak Tol; Saraswati Nagar; Shanti Goreto; Gopi Krishna        5      0.31    18747.52        0.81            0.98  T2: Transit-served commercial corridor  0.96  0.81  0.62  0.79  0.89
+5            6               Pani Tanki                                                                                                                                                                                                                                                                                                                                                                                                                                                       Pani Tanki        1      0.06     1536.68        0.43            0.92         T0: Lower-intensity residential  0.88  0.00  0.36  0.42  0.49
+6            7            Machhapokhari                                                                                                                                                                                                                                                                                                                                                                                                                                                    Machhapokhari        1      0.06     4507.60        0.65            0.83  T2: Transit-served commercial corridor  0.98  0.00  0.58  0.96  0.72
+7            8      Deepjyoti (nearest)                                                                                                                                                                                                                                                                                                                                                                                                                                                                         1      0.06     4961.86        0.73            0.92                T1: Dense mixed-use core  0.99  0.60  0.78  0.46  0.80
+             dock  dist_to_nearest_robust_cell_m  hot_share_of_containing_cell
+0        Pulchowk                         1628.0                      0.333333
+1     Bagalamukhi                         2245.0                      0.333333
+2  Patan Sundhara                         1538.0                      0.333333
+3       Lagankhel                         2282.0                      0.000000
